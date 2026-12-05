@@ -7,6 +7,7 @@ My C++ DSA and LeetCode practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/26ashmit/DSA-Practice/tree/main/0001-two-sum/) | Easy |
+| [0066-plus-one](https://github.com/26ashmit/DSA-Practice/tree/main/0066-plus-one/) | Easy |
 | [0268-missing-number](https://github.com/26ashmit/DSA-Practice/tree/main/0268-missing-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -16,6 +17,7 @@ My C++ DSA and LeetCode practice
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/26ashmit/DSA-Practice/tree/main/0066-plus-one/) | Easy |
 | [0268-missing-number](https://github.com/26ashmit/DSA-Practice/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
